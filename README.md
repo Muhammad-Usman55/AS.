@@ -49,7 +49,7 @@ This project includes:
 1. Clone this repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Muhammad-Usman55/AS..git
 cd AS
 ```
 
@@ -62,12 +62,12 @@ For the best development workflow, run it with a local static server (for exampl
 - Start shopping from the storefront.
 - Add items to your bag.
 - Open cart and proceed to checkout.
-- Complete each checkout step and place an order.
+- Complete each checkout step using fictional sample information. The checkout is a front-end demonstration and does not place a real order.
 
 ## Notes
 
 - This is a front-end-only project (no backend/payment gateway integration).
-- Data persistence is handled in the browser via Local Storage.
+- Data persistence is handled in the browser via Local Storage. Do not enter real payment card details or personal addresses in the demo.
 
 ## Future Improvements
 
